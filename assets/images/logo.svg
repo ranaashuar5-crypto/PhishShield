@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160" role="img" aria-labelledby="title desc">
+  <title id="title">PhishShield logo</title>
+  <desc id="desc">A shield protecting an email envelope from a phishing hook</desc>
+  <defs>
+    <linearGradient id="shield" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0f766e"/>
+    </linearGradient>
+  </defs>
+  <path d="M80 8 139 29v43c0 39-23 66-59 82C44 138 21 111 21 72V29L80 8Z" fill="url(#shield)"/>
+  <path d="M46 55h68v48H46z" rx="7" fill="#fff"/>
+  <path d="m48 58 32 25 32-25" fill="none" stroke="#1e3a5f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M111 37c19 4 25 18 18 30-5 9-18 8-21-2-2-7 4-13 10-10" fill="none" stroke="#fbbf24" stroke-width="7" stroke-linecap="round"/>
+  <circle cx="108" cy="66" r="5" fill="#dc2626"/>
+</svg>
