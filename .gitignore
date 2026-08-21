@@ -1,0 +1,8 @@
+config/local.php
+storage/installed.lock
+ai_service/venv/
+ai_service/__pycache__/
+ai_service/tests/__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
